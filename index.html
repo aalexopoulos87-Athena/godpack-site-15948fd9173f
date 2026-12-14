@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Godpack Games | Trading Card Game Publisher and Studio</title>
+<meta name="description" content="Godpack Games, Inc. designs, produces and launches original and licensed trading card games, with distribution, organized play and retail built in.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0D1B33;--navy2:#13264A;--ink:#1C2433;--muted:#5A6272;--gold:#B9975B;--gold2:#D8BF8A;--ivory:#F8F5EE;--paper:#FFFFFF;--line:#E4DCCB;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--w:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--ivory);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--navy);padding:8px 14px;z-index:99}.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--navy);margin:0;letter-spacing:.005em}
+h2{font-size:clamp(34px,4.4vw,52px);line-height:1.08;margin:14px 0 18px}
+h3{font-size:25px;line-height:1.2}
+.lede{font-size:19px;color:var(--muted);max-width:720px;margin:0}
+.rule{display:flex;align-items:center;gap:14px;margin:0 0 6px}.rule:before{content:"";width:36px;height:1px;background:var(--gold)}
+section{padding:112px 0}
+.ic{width:40px;height:40px;color:var(--gold);flex:none}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(13,27,51,.96);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid rgba(185,151,91,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand img{width:44px;height:44px}
+.brand span{font:600 21px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase}
+.links{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.links a{color:#D9DEE8;text-decoration:none;font-size:14px;letter-spacing:.04em;padding:6px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover{color:#fff;border-color:var(--gold)}
+.cta{display:inline-block;font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:16px 26px;border:1px solid var(--gold);color:var(--navy);background:var(--gold);transition:background .25s,color .25s}
+.cta:hover{background:transparent;color:var(--gold2)}
+.cta.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}.cta.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.nav .cta{padding:12px 18px;font-size:12px}
+.menu{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;padding:9px 12px;font:500 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:120px 0 128px}
+.hero:before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 4l24 24-24 24L4 28z' fill='none' stroke='%23B9975B' stroke-opacity='.08'/%3E%3C/svg%3E");opacity:.9}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 40%,rgba(185,151,91,.16),transparent 60%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(46px,6.4vw,86px);line-height:1.02;margin:22px 0 26px;font-weight:500}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero p{color:#C9D0DD;font-size:19px;max-width:600px;margin:0 0 40px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.crest{position:relative;display:grid;place-items:center}
+.fan{width:100%;max-width:420px}
+.crest img{position:absolute;width:96px;height:96px;top:43%;left:50%;transform:translate(-50%,-50%);filter:drop-shadow(0 4px 18px rgba(0,0,0,.4))}
+/* stats */
+.stats{background:var(--navy2);color:#fff;padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:46px 28px;border-left:1px solid rgba(185,151,91,.22)}.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:500 54px/1 var(--serif);color:var(--gold2);margin-bottom:12px}
+.stat span{font-size:14px;color:#B9C1CF;line-height:1.5;display:block;max-width:230px}
+/* about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.checks{list-style:none;padding:0;margin:8px 0 0;border-top:1px solid var(--line)}
+.checks li{padding:15px 0 15px 34px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
+.checks li:before{content:"";position:absolute;left:4px;top:24px;width:9px;height:9px;border:1px solid var(--gold);transform:rotate(45deg)}
+.about p{color:var(--muted);margin:0 0 18px}
+/* capabilities */
+.caps{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.cap{padding:40px 34px 42px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .3s}
+.cap:hover{background:var(--ivory)}
+.cap h3{margin:22px 0 10px;font-size:24px}.cap p{margin:0;color:var(--muted);font-size:15.5px}
+/* timeline */
+.tl{list-style:none;margin:60px 0 0;padding:0;position:relative}
+.tl:before{content:"";position:absolute;left:180px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:180px 1fr;gap:0 48px;padding:0 0 46px;position:relative}
+.tl li:after{content:"";position:absolute;left:175px;top:8px;width:10px;height:10px;background:var(--ivory);border:1px solid var(--gold);transform:rotate(45deg)}
+.tl .yr{font:600 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);padding-top:4px}
+.tl h3{margin-bottom:8px}.tl p{margin:0;color:var(--muted);max-width:720px}
+/* alpha */
+.alpha{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.alpha h2{color:#fff}.alpha p{color:#C9D0DD}
+.alpha .split{align-items:center}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(185,151,91,.25);border:1px solid rgba(185,151,91,.25)}
+.pillars div{background:var(--navy);padding:28px 26px}
+.pillars b{display:block;font:500 22px/1.2 var(--serif);color:var(--gold2);margin-bottom:6px}
+.pillars span{font-size:14.5px;color:#B9C1CF}
+/* partner */
+.posture{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.post{background:var(--paper);border:1px solid var(--line);padding:40px 34px;position:relative}
+.post:before{content:"";position:absolute;left:34px;right:34px;top:-1px;height:2px;background:var(--gold)}
+.post h3{margin:20px 0 10px}.post p{margin:0;color:var(--muted);font-size:15.5px}
+.names{margin-top:72px;text-align:center}
+.names h3{font-size:16px;font-family:var(--sans);font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.namelist{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;list-style:none;padding:0;margin:22px auto 0;max-width:980px}
+.namelist li{font:500 23px/1.3 var(--serif);color:var(--navy);padding:0 22px;border-left:1px solid var(--line)}
+.namelist li:first-child{border-left:0}
+.names small{display:block;margin-top:20px;color:var(--muted);font-size:14px}
+/* retail */
+.retail{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.panel{border:1px solid var(--line);padding:38px 36px;background:var(--ivory)}
+.panel h3{margin:0 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.tags li{font-size:13px;letter-spacing:.04em;border:1px solid var(--gold);color:var(--navy);padding:6px 12px}
+/* people */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:52px}
+.person{background:var(--paper);border:1px solid var(--line);padding:32px 26px 30px}
+.mono{width:62px;height:62px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font:500 22px/1 var(--serif);color:var(--navy);letter-spacing:.06em;background:var(--ivory)}
+.person h3{margin:20px 0 4px;font-size:24px}
+.role{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 14px}
+.person ul{margin:0;padding:0;list-style:none}.person li{font-size:14.5px;color:var(--muted);padding:7px 0;border-top:1px solid var(--line)}
+.sub{margin-top:84px}
+/* contact */
+.contact{background:var(--navy);color:#fff;text-align:center;padding:120px 0}
+.contact h2{color:#fff;max-width:820px;margin:16px auto 18px}
+.contact p{color:#C9D0DD;max-width:620px;margin:0 auto 40px}
+.contact .ic{margin:0 auto 10px;width:46px;height:46px}
+.mailto{font:500 clamp(24px,3vw,34px)/1.2 var(--serif);color:var(--gold2);text-decoration:none;border-bottom:1px solid rgba(216,191,138,.4);padding-bottom:4px}
+.mailto:hover{border-color:var(--gold2)}
+footer{background:#08132A;color:#8B95A8;font-size:13px;padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{width:30px;height:30px}
+footer .fb{display:flex;align-items:center;gap:12px}
+/* motion */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.cap,.cta,.links a{transition:none}}
+/* responsive */
+@media (max-width:1080px){.people{grid-template-columns:repeat(2,1fr)}.links{gap:20px}}
+@media (max-width:920px){
+ section{padding:84px 0}
+ .menu{display:block}.nav .cta{display:none}
+ .links{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--navy);padding:8px 28px 20px;border-bottom:1px solid rgba(185,151,91,.25)}
+ .links.open{display:flex}.links a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:16px}
+ .hero{padding:80px 0 88px}.hero .wrap{grid-template-columns:1fr}.crest{max-width:300px;margin:0 auto}
+ .stats .wrap{grid-template-columns:1fr 1fr}.stat{padding:34px 20px}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid rgba(185,151,91,.22)}
+ .split{grid-template-columns:1fr;gap:40px}
+ .grid3,.posture{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ body{font-size:16px}.wrap{padding:0 22px}
+ .grid3,.posture,.people,.pillars{grid-template-columns:1fr}
+ .stat b{font-size:42px}.stat{padding:28px 14px}
+ .tl:before{left:5px}.tl li{grid-template-columns:1fr;padding-left:32px}.tl li:after{left:0}.tl .yr{margin-bottom:6px}
+ .namelist li{font-size:20px;padding:0 14px}
+ .brand span{font-size:18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Godpack Games home"><img src="assets/godpack-logo-white.png" alt="" width="44" height="44"><span>Godpack Games</span></a>
+  <nav aria-label="Primary">
+   <button class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+   <ul class="links" id="navlinks">
+    <li><a href="#company">Company</a></li>
+    <li><a href="#capabilities">Capabilities</a></li>
+    <li><a href="#record">Track Record</a></li>
+    <li><a href="#alpha-clash">Alpha Clash</a></li>
+    <li><a href="#partners">Partnerships</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+   </ul>
+  </nav>
+  <a class="cta" href="#contact">Contact</a>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h-hero">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Trading Card Game Publisher and Studio</p>
+   <h1 id="h-hero">Licensed tabletop games. <em>Designed to scale.</em></h1>
+   <p>Godpack Games designs, produces and launches original and licensed trading card games, board games and hybrid products, with manufacturing, distribution, organized play and retail built in from day one.</p>
+   <div class="btns"><a class="cta" href="#partners">Partner with us</a><a class="cta ghost" href="#record">Our track record</a></div>
+  </div>
+  <div class="crest"><svg class="fan" viewBox="0 0 420 360" aria-hidden="true" fill="none">
+ <g stroke="#B9975B" stroke-width="1.1">
+  <g transform="rotate(-14 210 300)"><rect x="120" y="60" width="150" height="220" rx="10"/><rect x="130" y="70" width="130" height="200" rx="6" opacity=".5"/></g>
+  <g transform="rotate(14 210 300)"><rect x="150" y="60" width="150" height="220" rx="10"/><rect x="160" y="70" width="130" height="200" rx="6" opacity=".5"/></g>
+  <g><rect x="135" y="40" width="150" height="220" rx="10" fill="#0D1B33"/><rect x="145" y="50" width="130" height="200" rx="6" opacity=".6"/>
+   <path d="M210 92l34 58-34 58-34-58z"/><path d="M210 112l22 38-22 38-22-38z" opacity=".6"/><circle cx="210" cy="150" r="6"/>
+   <path d="M160 70h20M240 230h20" opacity=".7"/></g>
+ </g></svg><img src="assets/godpack-logo-white.png" alt="Godpack Games lion crest" width="96" height="96"></div>
+ </div>
+</section>
+
+<section class="stats" aria-label="Track record in numbers">
+ <div class="wrap"><div class="stat rv"><b>1,000+</b><span>North American stores reached at the My Hero Academia TCG launch</span></div><div class="stat rv"><b>900</b><span>players at a single One Piece Card Game event</span></div><div class="stat rv"><b>558</b><span>players at the 2018 Pokémon Toronto Regional Championships</span></div><div class="stat rv"><b>2014</b><span>year our Carta Magica game stores opened in Montreal and Ottawa</span></div></div>
+</section>
+
+<section id="company" class="about" aria-labelledby="h-company">
+ <div class="wrap split">
+  <div class="rv">
+   <p class="eyebrow rule">The Company</p>
+   <h2 id="h-company">We build and scale licensed tabletop games.</h2>
+   <p>Godpack Games is a tabletop developer and operator focused on licensed intellectual property. We design, produce and launch trading card games, board games and hybrid products built for retail success and long-term player engagement.</p>
+   <p>Our team brings experience across game design, licensing, manufacturing, distribution and organized play, with a track record of building systems that drive engagement, retention and scalable growth. From concept to global launch, we develop premium tabletop products designed for long-term growth.</p>
+  </div>
+  <div class="rv">
+   <h3>Proven execution at scale</h3>
+   <ul class="checks"><li>Designed and launched licensed trading card games and tabletop systems</li><li>Built and scaled organized play programs across multiple regions</li><li>Executed large-scale live events supporting thousands of players</li><li>Developed game engines and mechanics focused on long-term engagement</li><li>Created structured competitive ecosystems that drive retention and repeat play</li><li>Worked directly with licensors, partners and retail channels to support product growth</li><li>Supported manufacturing, distribution and retail integration across global markets</li></ul>
+  </div>
+ </div>
+</section>
+
+<section id="capabilities" class="caps" aria-labelledby="h-caps">
+ <div class="wrap">
+  <p class="eyebrow rule">Capabilities</p>
+  <h2 id="h-caps">One partner, from first card to championship.</h2>
+  <p class="lede">Everything a trading card game needs to launch and keep growing, run by people who have done it before.</p>
+  <div class="grid3"><div class="cap rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="20" height="30" rx="2"/><rect x="18" y="12" width="20" height="30" rx="2"/><path d="M24 22l4 4-4 4-4-4z"/></svg><h3>Game Design and Development</h3><p>Original and licensed TCGs, board games and hybrid products: game engines, set architecture, rarity and product configuration, and playtesting.</p></div><div class="cap rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V8h20v10"/><rect x="8" y="18" width="32" height="14" rx="2"/><path d="M14 28h20v12H14z"/><path d="M18 33h12M18 37h8"/></svg><h3>Printing and Manufacturing</h3><p>Production planning, print lead times and manufacturing managed in-house, with experience supporting manufacturing across global markets.</p></div><div class="cap rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="15"/><path d="M9 24h30M24 9c5 4 5 26 0 30M24 9c-5 4-5 26 0 30"/></svg><h3>Hobby Distribution</h3><p>Distribution and retail channel integration across North America, including Canadian distribution for Bandai TCGs and team experience in mass-market and mid-tier retail.</p></div><div class="cap rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8h16v8a8 8 0 0 1-16 0z"/><path d="M16 11h-5a5 5 0 0 0 5 7M32 11h5a5 5 0 0 1-5 7"/><path d="M24 24v8M18 40h12M20 32h8v8h-8z"/></svg><h3>Organized Play and Events</h3><p>Store play, championships, side events, judge programs and logistics, run end to end, from Friday night locals to championship halls.</p></div><div class="cap rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18l3-9h26l3 9"/><path d="M8 18h32v4a5 5 0 0 1-8 0 5 5 0 0 1-8 0 5 5 0 0 1-8 0 5 5 0 0 1-8 0z"/><path d="M11 26v14h26V26M20 40v-9h8v9"/></svg><h3>Retail</h3><p>Our Carta Magica game stores in Montreal and Ottawa, operating since 2014: every product decision tested at the counter.</p></div><div class="cap rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l15 6v10c0 9-6 16-15 20C15 38 9 31 9 22V12z"/><path d="M18 23l4 4 8-8"/></svg><h3>Licensing and IP Integration</h3><p>Licensed asset integration, original art direction and close collaboration with licensors and brand stakeholders.</p></div></div>
+ </div>
+</section>
+
+<section id="record" aria-labelledby="h-record">
+ <div class="wrap">
+  <p class="eyebrow rule">Track Record</p>
+  <h2 id="h-record">Decades of launches, programs and play.</h2>
+  <p class="lede">The collective experience of a team that has operated across leading global tabletop and entertainment companies.</p>
+  <ol class="tl"><li class="rv"><div class="yr">1998 to 2021</div><div><h3>Multi-IP licensed tabletop experience</h3><p>Licensing acquisition and IP integration across multiple global brands, trading card game and tabletop system development, convention programs, and full mass-market and mid-tier distribution (Walmart, Target, Hobby Lobby, Hot Topic, GameStop and more).</p></div></li><li class="rv"><div class="yr">2018 to 2020</div><div><h3>Play! Pokémon Premier Organizer</h3><p>Premier Organizer support for official Play! Pokémon events, including the 2018 Toronto Regional Championships with 558 players. Large-scale regional and competitive tournaments, event formats, and on-site operations.</p></div></li><li class="rv"><div class="yr">2021</div><div><h3>My Hero Academia TCG</h3><p>Masterminded and created the My Hero Academia TCG, licensed through Crunchyroll, with original art direction in collaboration with Studio Bones: the first American company to draw original art for a Japanese anime. Launched into 1,000+ North American stores.</p></div></li><li class="rv"><div class="yr">2021 to present</div><div><h3>Alpha Clash, original IP</h3><p>Creation and development of the Alpha Clash trading card game: core game systems, PvE, competitive and expansion-based play, organized play and global community growth, with expansion into comics and novels.</p></div></li><li class="rv"><div class="yr">2022 to present</div><div><h3>Bandai TCG ecosystem</h3><p>Organized play, convention and judge program support across One Piece, Digimon and Dragon Ball Super, Canadian distribution for Bandai TCGs, and a 900-player One Piece event. Yu-Gi-Oh! Championship Series Niagara Falls 2022 with Konami's organized play team.</p></div></li><li class="rv"><div class="yr">2024</div><div><h3>Disney Lorcana advising</h3><p>Advisory support on organized play program structure, judge program development, tournament frameworks and convention support within a large-scale retail and organized play launch.</p></div></li></ol>
+ </div>
+</section>
+
+<section id="alpha-clash" class="alpha" aria-labelledby="h-alpha">
+ <div class="wrap split">
+  <div class="rv">
+   <p class="eyebrow rule">Original IP</p>
+   <h2 id="h-alpha">Alpha Clash</h2>
+   <p>Alpha Clash is our original hero-based trading card game, created by Chief Creative Officer Ridge Kiley and developed since 2021. It is the proving ground for the systems we bring to every licensed game: scalable product architecture, competitive and cooperative play, and a global organized play community.</p>
+   <p>The franchise has grown beyond the table into comics, novels and multi-platform storytelling, with ongoing live operations and franchise development.</p>
+  </div>
+  <div class="pillars rv">
+   <div><b>Core systems</b><span>Game engine and scalable product architecture</span></div>
+   <div><b>Ways to play</b><span>PvE, competitive and expansion-based gameplay</span></div>
+   <div><b>Community</b><span>Organized play program design and global growth</span></div>
+   <div><b>Franchise</b><span>Retail, direct-to-consumer, comics and novels</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="partners" aria-labelledby="h-partners">
+ <div class="wrap">
+  <p class="eyebrow rule">Partnerships</p>
+  <h2 id="h-partners">Built to scale. Ready for the right IP partner.</h2>
+  <p class="lede">We work with IP holders and publishers in the way that fits each property best.</p>
+  <div class="posture">
+   <div class="post rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M8 34l3-18 8 8 5-12 5 12 8-8 3 18z"/><path d="M8 40h32"/></svg><h3>Licensing</h3><p>For IP holders: we license your property and build a complete trading card game around it, from game design and art direction to manufacturing, launch and organized play.</p></div>
+   <div class="post rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26l8-8 6 2 6-4 6 2 10 8"/><path d="M14 18l-8 8 8 8 4-2 6 4 4-2 4 2 8-8"/><path d="M20 32l4-4M24 36l4-4"/></svg><h3>Joint ventures</h3><p>For partners who want to build together: shared ventures that combine your IP and brand with our development, operations and market reach.</p></div>
+   <div class="post rv"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="15"/><path d="M9 24h30M24 9c5 4 5 26 0 30M24 9c-5 4-5 26 0 30"/></svg><h3>Distribution and services</h3><p>For publishers: distribution, organized play, events and retail support, so an established game can reach new players and new markets.</p></div>
+  </div>
+  <div class="names rv">
+   <h3>Our team's experience includes work with</h3>
+   <ul class="namelist"><li>StudioCanal</li><li>Warner Bros.</li><li>Toei Animation</li><li>20th Century Fox</li><li>Bandai Namco</li><li>Capcom</li><li>Disney</li><li>Paramount</li><li>Crunchyroll</li></ul>
+   <small>Original art direction in collaboration with Studio Bones. Organized play programs for Bandai TCGs, Disney Lorcana, Pokémon Canada, UniVersus and Alpha Clash.</small>
+  </div>
+ </div>
+</section>
+
+<section class="retail" aria-labelledby="h-retail">
+ <div class="wrap split">
+  <div class="rv">
+   <p class="eyebrow rule">Retail and Organized Play</p>
+   <h2 id="h-retail">Every decision tested at the counter.</h2>
+   <p class="lede">We run our own game stores, so we see what players buy, what keeps them coming back, and what makes a launch work in a real store.</p>
+  </div>
+  <div class="panel rv">
+   <h3>Carta Magica, Montreal and Ottawa</h3>
+   <p style="margin:0;color:var(--muted)">Operating since 2014. Authorized retailer with weekly leagues and premier events through CM Professional Events.</p>
+   <ul class="tags"><li>Pokémon</li><li>One Piece</li><li>Yu-Gi-Oh!</li><li>Gundam</li><li>Union Arena</li><li>Disney Lorcana</li><li>Riftbound</li></ul>
+  </div>
+ </div>
+</section>
+
+<section id="leadership" aria-labelledby="h-lead">
+ <div class="wrap">
+  <p class="eyebrow rule">Leadership</p>
+  <h2 id="h-lead">Operators who have done it before.</h2>
+  <p class="lede">A leadership team with deep experience across licensed tabletop products, global distribution and organized play at scale.</p>
+  <div class="people"><article class="person rv"><div class="mono" aria-hidden="true">AA</div><h3>Alexander Alexopoulos</h3><p class="role">Chief Executive Officer and President</p><ul><li>Organized play leader across Carta Magica and Jasco Games</li><li>Creator of the My Hero Academia TCG and former COO of Jasco Games (UniVersus)</li><li>Extensive experience in manufacturing and production</li><li>Owner of Carta Magica since 2014</li></ul></article><article class="person rv"><div class="mono" aria-hidden="true">GK</div><h3>Garett Kiley</h3><p class="role">Chief Operations Officer</p><ul><li>Oversees operations, production and delivery</li><li>COO of Rising Empire Studios</li><li>Background in high-performance leadership and operational systems</li></ul></article><article class="person rv"><div class="mono" aria-hidden="true">RK</div><h3>Ridge Kiley</h3><p class="role">Chief Creative Officer</p><ul><li>Creator of the Alpha Clash TCG and franchise</li><li>CEO of Rising Empire Studios</li><li>Leads multi-franchise development across tabletop and media</li></ul></article><article class="person rv"><div class="mono" aria-hidden="true">JH</div><h3>Jason Hawronsky</h3><p class="role">Chief Brand Strategist</p><ul><li>Former owner of Jasco Games (UniVersus)</li><li>Led publishing of My Hero Academia, Street Fighter, Mega Man and other licensed titles</li><li>CEO of XP Network, connecting digital rewards with organized play</li></ul></article></div>
+  <div class="sub">
+   <p class="eyebrow rule">Strategic Advisors</p>
+   <h2 style="font-size:clamp(30px,3.4vw,42px)">Counsel from across games, retail and technology.</h2>
+   <div class="people"><article class="person rv"><div class="mono" aria-hidden="true">AC</div><h3>Andrew Costello</h3><p class="role">Strategic Advisor</p><ul><li>Founded EvenPlay</li><li>Founded Mirus (acquired by ShuffleMaster)</li><li>Expert in regulated gaming environments</li></ul></article><article class="person rv"><div class="mono" aria-hidden="true">LC</div><h3>Louis Castle</h3><p class="role">Strategic Advisor</p><ul><li>Founded Westwood Studios</li><li>Former Head of Studios at Amazon and CCO at EA Los Angeles</li><li>Six Game of the Year awards</li></ul></article><article class="person rv"><div class="mono" aria-hidden="true">JG</div><h3>John Grams</h3><p class="role">Strategic Advisor</p><ul><li>Former VP of Asmodee and Fantasy Flight Games</li><li>President of Tabletop at XP Network</li><li>Industry expert in mass-market retail and global distribution</li></ul></article><article class="person rv"><div class="mono" aria-hidden="true">CF</div><h3>Chase Farmer</h3><p class="role">Strategic Advisor</p><ul><li>Built platforms at Apple and Plaid</li><li>Contributed to the iOS App Store redesign</li><li>CTO at XP Network</li></ul></article></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact" aria-labelledby="h-contact">
+ <div class="wrap rv">
+  <svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="36" height="24" rx="2"/><path d="M6 14l18 13 18-13"/></svg>
+  <p class="eyebrow">Contact</p>
+  <h2 id="h-contact">Let's build the next leading tabletop franchise.</h2>
+  <p>For licensing, partnership and distribution inquiries, write to our Chief Executive Officer.</p>
+  <a class="mailto" href="mailto:ceo@godpackgames.com">ceo@godpackgames.com</a>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fb"><img src="assets/godpack-logo-white.png" alt="" width="30" height="30"><span>&copy; 2026 Godpack Games, Inc. All rights reserved.</span></div>
+  <span>All trademarks named belong to their respective owners.</span>
+ </div>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+(function(){var b=document.querySelector('.menu'),l=document.getElementById('navlinks');
+b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+els.forEach(function(e){io.observe(e)});})();
+</script>
+</body>
+</html>
